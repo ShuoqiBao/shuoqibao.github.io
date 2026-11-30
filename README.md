@@ -1,21 +1,38 @@
-# Shuoqi Bao’s personal site
+# Shuoqi Bao personal website
 
-The entrance opens into an interactive 3D office. The **Classic site** link opens the text-first résumé at `classic/`. Both views use the bilingual section content in `js/content.js`.
+This replacement is a simple bilingual portfolio written with AI assistance
+for CSI205TC Question 2. Its HTML, CSS and JavaScript were newly written for
+this version. No downloaded website template, room framework, UI framework,
+Three.js library or external CDN assets are included. Personal information and
+the user's existing CV were retained. The former office website and its
+third-party notices are preserved separately under `work/backups`.
+
+## Files
+
+- `index.html`: English content, Chinese translations, page structure and links.
+- `styles.css`: responsive layout, light and dark colours, print styling.
+- `script.js`: language and theme preferences, active section navigation.
+- `assets/Shuoqi-Bao-CV.pdf`: the user's existing CV, unchanged.
+- `.nojekyll`: static GitHub Pages publishing.
 
 ## Preview
 
-From this directory, run `python -m http.server 8766 --bind 127.0.0.1`, then visit `http://127.0.0.1:8766/`.
+From this folder, run `python -m http.server 8766 --bind 127.0.0.1` and open
+`http://127.0.0.1:8766/`. The main English content and links also work without
+JavaScript. No packages, build process, account keys or server are required
+for the published static page.
 
-## Update
+## Publish and report
 
-- Edit the matching English and Chinese entries in `js/content.js` to update a section.
-- Add project details under `projects-en` and `projects-zh`, and dated updates under `news-en` and `news-zh`.
-- Replace `assets/Shuoqi-Bao-CV.pdf` when the public English CV changes.
+Publish these files at the root of `shuoqibao.github.io`. Replacing the old
+deployment must also remove its obsolete `classic`, `css`, `js` and `vendor`
+files from the publishing branch; uploading only the new files would leave
+the old framework in that branch. The local backup retains the former site.
 
-## GitHub Pages
+After deployment, save new screenshots of the actual public page, check the
+navigation, language switch, theme switch and CV download, and capture a new
+HTTPS visit. Update Q2's implementation description and code listings in the
+report to describe this simple page instead of the former 3D office.
 
-Use the contents of this directory as the publishing root of the Pages repository, including `.nojekyll`. The site consists of static files and uses a locally included Three.js dependency. Publish from the root of the selected branch. After deployment, use the resulting `github.io` address for the Q2 network measurements.
-
-## Credits
-
-The doorway, room and camera framework adapt [Walk-in Homepage](https://github.com/jong980812/walk-in-homepage) by Jongseo Lee. The upstream MIT notice appears in `LICENSE`. Three.js r170 and the RoundedBoxGeometry addon are included under the MIT license in `vendor/three/LICENSE`.
+The teacher's latest clarification disallows using online website code and
+allows AI-assisted coding. Record that assistance honestly in the coursework.
